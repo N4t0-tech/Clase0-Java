@@ -1,7 +1,7 @@
-import java.util.Scanner;
 // Auto examen de datos primitivos y wrapper classes
+import java.util.Scanner;
+// Menú para mostrar tipos de datos primitivos y wrapper classes, además de permitir ingresar datos por teclado
 public class MenuVariables {
-
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         int opcion;
@@ -37,6 +37,7 @@ public class MenuVariables {
 
         scanner.close();
     }
+// Método para ingresar datos por teclado y mostrarlos
     public static void ingresardatos(Scanner scanner) {
         System.out.println("\n--- INGRESAR TIPOS DE DATOS ---");
 
@@ -74,6 +75,7 @@ public class MenuVariables {
         System.out.println("char: " + c);
         System.out.println("boolean: " + bool);
     }
+// Método para mostrar tipos de datos primitivos con explicación
     public static void mostrarPrimitivos() {
         System.out.println("\n--- TIPOS PRIMITIVOS ---");
 
@@ -106,6 +108,7 @@ public class MenuVariables {
         System.out.println("char → un solo carácter");
         System.out.println("boolean → true o false");
     }
+// Método para mostrar wrapper classes con explicación
         public static void mostrarWrappers() {
         System.out.println("\n--- WRAPPER CLASSES ---");
 
